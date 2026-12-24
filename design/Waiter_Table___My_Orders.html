@@ -1,0 +1,504 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Waiter Table &amp; My Orders — Sheba Gold Lounge</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="fd77005eec47be55===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'gold': '#D4AF37',
+        'on-gold': '#1A1400',
+        'success': '#34D399',
+        'on-success': '#042F1E',
+        'warning': '#FBBF24',
+        'on-warning': '#2B1B00',
+        'light-primary': '#735C00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D4AF37',
+        'light-on-primary-container': '#241A00',
+        'light-secondary': '#6D5D2F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F7E1A6',
+        'light-on-secondary-container': '#241A00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#FFF8F0',
+        'light-on-background': '#1F1B13',
+        'light-surface': '#FFF8F0',
+        'light-surface-dim': '#E1D9CC',
+        'light-surface-bright': '#FFF8F0',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FBF3E5',
+        'light-surface-container': '#F5EDDF',
+        'light-surface-container-high': '#EFE7DA',
+        'light-surface-container-highest': '#EAE1D4',
+        'light-on-surface': '#1F1B13',
+        'light-on-surface-variant': '#4D4635',
+        'light-outline': '#7F7663',
+        'light-outline-variant': '#D0C5AF',
+        'dark-primary': '#F2CA50',
+        'dark-on-primary': '#241A00',
+        'dark-primary-container': '#D4AF37',
+        'dark-on-primary-container': '#1A1400',
+        'dark-secondary': '#DAC58D',
+        'dark-on-secondary': '#241A00',
+        'dark-secondary-container': '#3C2F05',
+        'dark-on-secondary-container': '#F7E1A6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0B0B0D',
+        'dark-on-background': '#F4EFE6',
+        'dark-surface': '#0B0B0D',
+        'dark-surface-dim': '#070709',
+        'dark-surface-bright': '#26262E',
+        'dark-surface-container-lowest': '#08080A',
+        'dark-surface-container-low': '#121216',
+        'dark-surface-container': '#18181D',
+        'dark-surface-container-high': '#202027',
+        'dark-surface-container-highest': '#2A2A33',
+        'dark-on-surface': '#F4EFE6',
+        'dark-on-surface-variant': '#B8B0A2',
+        'dark-outline': '#7E776B',
+        'dark-outline-variant': '#2E2E37',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Bodoni Moda"', 'sans-serif'],
+        'headline': ['"Bodoni Moda"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Reddit Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '260ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Reddit+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    body { font-family: "Raleway", sans-serif; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface min-h-screen">
+  <div class="min-h-screen w-full max-w-md mx-auto flex flex-col pb-32">
+
+    <!-- Waiter Header -->
+    <header class="sticky top-0 z-30 bg-dark-surface/95 border-b border-dark-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-md min-w-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAvy0VJ1Qgg_UYf2pnw0xvLePskKQGwXytPiKDUMpL9liAigra0xqYGrahI9UncKJBzWJk2HuqyHVBVCPAe1Av2qoIjS3j8FBcbcG58-K4SfTRmGFRMfhyx2D6KYcmlImSEr1duIF0iBPjfl60NOOqUusyEGBnJI5KlpQOMT9SCMJRZgt1edtrhdTh2ISv6ayAP2jMSazc1BCorSbD4Ps979zdXIBI8h81QiQnSbOVtXzvgVrVk4Z-5" alt="Sheba Gold Lounge" class="w-10 h-10 rounded-lg object-cover border border-dark-primary shrink-0" data-stitch-original-src="47651c3ac4e3e621===../../images/restaurant_logo.jpg">
+        <div class="min-w-0">
+          <h1 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Waiter • Dawit K.</h1>
+          <div class="flex items-center gap-1.5">
+            <span class="material-symbols-outlined text-[14px] text-success" aria-hidden="true">cloud_done</span>
+            <span id="sync-status-label" class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Auto-saved • Persistent</span>
+          </div>
+        </div>
+      </div>
+      <div class="px-3 py-1.5 rounded-full bg-dark-surface-container border border-dark-primary/40 flex items-center gap-1.5 shrink-0">
+        <span class="w-2 h-2 rounded-full bg-dark-primary" aria-hidden="true"></span>
+        <span id="active-table-pill" class="font-mono text-mono-sm text-dark-primary tabular-nums" data-design-text-token="mono-sm">T-04</span>
+      </div>
+    </header>
+
+    <!-- Unified Single-Screen Flow -->
+    <main class="px-page-margin py-gutter-lg flex flex-col gap-gutter-xl">
+      <!-- 1. Table Selection (Always Active) -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Select Table</h2>
+          <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Drafts saved per table</span>
+        </div>
+        <div id="table-grid" class="grid grid-cols-4 gap-gutter-sm"></div>
+      </section>
+
+      <!-- 2. Add Dishes for Selected Table -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 id="dishes-heading" class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Add Dishes • T-04</h2>
+          <button id="clear-draft-btn" type="button" onclick="clearCurrentDraft()" hidden class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface-variant font-label text-label-sm hover:text-dark-error">
+            <span class="material-symbols-outlined text-[15px]" aria-hidden="true">restart_alt</span>
+            <span>Clear Draft</span>
+          </button>
+        </div>
+        <div id="dish-list" class="flex flex-col gap-gutter-sm"></div>
+      </section>
+
+      <!-- 3. My Active Orders (Uninterrupted in Same View, Read-Only Payment Status) -->
+      <section aria-labelledby="my-orders-heading" class="flex flex-col gap-gutter-md pt-2 border-t border-dark-outline-variant">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-2">
+            <h2 id="my-orders-heading" class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">My Orders</h2>
+            <span id="my-orders-badge" class="px-2 py-0.5 rounded-full bg-dark-primary/20 text-dark-primary font-mono text-mono-sm tabular-nums">2</span>
+          </div>
+          <div class="flex items-center gap-1 p-1 rounded-lg bg-dark-surface-container border border-dark-outline-variant">
+            <button type="button" id="filter-all" onclick="setOrderFilter(&#39;all&#39;)" class="px-2.5 py-1 rounded-md bg-dark-primary text-dark-on-primary font-label text-label-sm">All</button>
+            <button type="button" id="filter-active" onclick="setOrderFilter(&#39;active&#39;)" class="px-2.5 py-1 rounded-md text-dark-on-surface-variant font-label text-label-sm">Active</button>
+            <button type="button" id="filter-paid" onclick="setOrderFilter(&#39;paid&#39;)" class="px-2.5 py-1 rounded-md text-dark-on-surface-variant font-label text-label-sm">Paid</button>
+          </div>
+        </div>
+
+        <div id="orders-list" class="flex flex-col gap-gutter-sm"></div>
+      </section>
+    </main>
+
+    <!-- Sticky Send Order Bar -->
+    <div id="send-bar" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-30 bg-dark-surface-container-low border-t border-dark-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex flex-col">
+        <span id="cart-meta" class="font-body text-body-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="body-sm">Table T-04 • 2 items</span>
+        <span id="cart-total" class="font-mono text-mono-lg text-dark-primary tabular-nums" data-design-text-token="mono-lg">ETB 2,050</span>
+      </div>
+      <button id="send-order-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="sendCurrentOrder()" class="px-6 py-3 rounded-md bg-dark-primary text-dark-on-primary font-label text-label-lg transition-transform duration-state-change active:scale-95">
+        <span data-design-text-token="label-lg">Send Order</span>
+      </button>
+    </div>
+  </div>
+
+  <div id="toast" hidden class="fixed top-20 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-full bg-dark-surface-container-highest text-dark-primary border border-dark-primary font-label text-label-md whitespace-nowrap"></div>
+  <script data-stitch-original-script="e772db4853585a32===../../images/dish_doro_wat.jpg|||61c1f39bfa0de878===../../images/dish_kitfo_special.jpg|||e04476d2a1968149===../../images/dish_tibs_gold.jpg|||58e3ab37cbd29ab0===../../images/drink_tej_spritz.jpg|||1c6a23138f7cf338===../../images/drink_cardamom_tea.jpg|||1a273c735e0382ad===../../images/dessert_baklava_gold.jpg">
+    const STORAGE_KEY = 'sheba_waiter_orders_unified_v1';
+    const TABLES = ['T-01', 'T-02', 'T-03', 'T-04', 'T-05', 'T-06', 'T-07', 'T-08'];
+    const MENU_ITEMS = [
+      { id: 'doro', name: 'Doro Wat Royal', price: 950, image: 'https://lh3.googleusercontent.com/aida/ALJJyrDkQLnStFlTF05lSG_7oLHtuOGP6yscleZ2Y3HjLW0ke1iVj3sVh5DjbqGWRmqqGxNkJ9UusjuYnvyOsDOJTzS4MmP2PTHefQDU05gfezoxChYp1ELUhARFhSEHpFJu8SMg8vpSd4_TnEspnrDQ6Az6ZoDv4KZDdFX9x5KJ-L_8mEI15kzTmWwe-Ndd_ACTCz3Pzd7FtOTKyekC4Ce8AnIcVwpmkEnyxSvxh1owelGjrrwESw4' },
+      { id: 'kitfo', name: 'Kitfo Special', price: 1100, image: 'https://lh3.googleusercontent.com/aida/ALJJyrBebbTBm8J4d-FlHgT3yRqOt9FS1ZeKTRoM16xB4vrIRrIJg45Jnx7tZrj-0nahzTL-9YeDVNg9wIiykSS3ITeYFUfAynpgmhw_KQFKS6ruzkY0HVzES-XO3mvu1qCNHs-XwQJ3sfzEQ3hfVQayr_dJTfcoKWgbzUlWxB7MZpeBTzq1DwCiFiH8KH_OyeJWIlpyJc-E_5FLmGgryubHUdDjBGBWEcdo6RtKEQqXXQPsnMsIEAm6-S-YB42B' },
+      { id: 'tibs', name: 'Sheba Gold Tibs', price: 1050, image: 'https://lh3.googleusercontent.com/aida/ALJJyrDVq2Kz3sOLzTtTqLnC0-gdRYXQgOGMzL41oFygjsZv-F2YWcN3nM-HTwgGThALe6k_kEICKsaXPZlEiX_KH90nb0Gf1qDpvQcqvVNsHXPqGPe974TBucO7dl17bvGP2Obopex8SIYLI8Zmo14uK6OGGZxoIVo7RqQH1pg6LIgSSLlRE2CPh3Ckg22f4axPLh2J_JVjW0SMHRbq27_fcUSmefH7S6_xipQ7Hrs_4bpuXk8A-sDSdg' },
+      { id: 'tej', name: 'Golden Tej Spritz', price: 480, image: 'https://lh3.googleusercontent.com/aida/ALJJyrB6xmj5d-bBRkg_PJWs7QKssLqm04ykEsRStHL95G0kb_m_qTswW0OjHkmnvCy2rBu94z-U3385D2ITIKQsFQ3qKdePIEfqQVWBkh4xDO3cE-loljdm42jxeYNOHMP_sr4dXCoUTP1p5bWhJCV-1DKuLtMxRkzdCPhhh97WAM1atHXoUdG9GC62wo1QruNpQKa-wbvEz4AQIm3FqenEcYR1HwgKDOi2seBEVGer5OU4goAbAz-rv5pIIw' },
+      { id: 'tea', name: 'Spiced Cardamom Tea', price: 260, image: 'https://lh3.googleusercontent.com/aida/ALJJyrAvFsANYgjFELY9AqEqUyvaWog1nG0zxW_1jnDdkIBRHmDAm8cySIGMaB3UhqX8RjOtNgOuakw4h7JjT4ceEdFphrXUQH8jlccKuc-N1yRlkn_Jw1uL7qsLlve9mcw_K0L25uBeqRocsOuz56JkVQdgi7J-7-qYtgJa_sVcXx_EVo-nofK15d6ToYbNDdfM86NNImpWXDEulRxLX9FziQmBxxc7xdgt7XCAW-us4N8u3kmmSSQIyzMXZzSz' },
+      { id: 'baklava', name: 'Pistachio Baklava', price: 420, image: 'https://lh3.googleusercontent.com/aida/ALJJyrBIikVdlZJ1pldG0Ip2hoF7z-YbbGsOlxK6NzTyOm1d8wM6tPGLOY_D1LsAty-a3C1nWfc0YdIMakgxPE8AHGzG9IXH9yUfRdpCsVkg7bCXzrdFWruW1nW8X5bDwIUyW2Q4eWQR7GG8pZnpA1K497mF46RyZNXQW3vDSJ1oxQ393iOdXfPGcgxIftXl-jDVfeTdvk0mQuRjBkZzUuoov8_xUasaoaZ7Is_5jO0Ssyf-siYG7ogJgO0ZpHzspho' }
+    ];
+
+    const DEFAULT_STATE = {
+      orderFilter: 'all',
+      selectedTable: 'T-04',
+      nextOrderNum: 1043,
+      drafts: {
+        'T-04': { doro: 1, kitfo: 1 }
+      },
+      orders: [
+        {
+          id: 1042,
+          table: 'T-04',
+          status: 'Preparing',
+          itemsText: '1× Doro Wat Royal, 1× Kitfo Special',
+          total: 2050,
+          timeLabel: 'Just now'
+        },
+        {
+          id: 1039,
+          table: 'T-02',
+          status: 'Paid • eBirr',
+          itemsText: '2× Golden Tej Spritz, 1× Pistachio Baklava',
+          total: 1380,
+          timeLabel: '18 mins ago'
+        }
+      ]
+    };
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return JSON.parse(JSON.stringify(DEFAULT_STATE));
+        const parsed = JSON.parse(raw);
+        return {
+          orderFilter: parsed.orderFilter || 'all',
+          selectedTable: parsed.selectedTable || 'T-04',
+          nextOrderNum: parsed.nextOrderNum || 1043,
+          drafts: parsed.drafts || {},
+          orders: Array.isArray(parsed.orders) ? parsed.orders : DEFAULT_STATE.orders
+        };
+      } catch (e) {
+        return JSON.parse(JSON.stringify(DEFAULT_STATE));
+      }
+    }
+
+    let state = loadState();
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        const label = document.getElementById('sync-status-label');
+        if (label) label.textContent = 'Auto-saved • Persistent';
+      } catch (e) {}
+    }
+
+    function getTableDraft(tableId) {
+      return state.drafts[tableId] || {};
+    }
+
+    function getDraftSummary(tableId) {
+      const draft = getTableDraft(tableId);
+      let count = 0;
+      let total = 0;
+      MENU_ITEMS.forEach(item => {
+        const q = draft[item.id] || 0;
+        count += q;
+        total += q * item.price;
+      });
+      return { count, total };
+    }
+
+    function renderTables() {
+      document.getElementById('active-table-pill').textContent = state.selectedTable;
+      const grid = document.getElementById('table-grid');
+      grid.innerHTML = TABLES.map(t => {
+        const isSelected = state.selectedTable === t;
+        const { count } = getDraftSummary(t);
+        const hasActiveOrder = state.orders.some(o => o.table === t && !o.status.startsWith('Paid'));
+
+        const btnClass = isSelected
+          ? 'relative py-3 rounded-xl bg-dark-primary text-dark-on-primary font-mono text-mono-md'
+          : 'relative py-3 rounded-xl bg-dark-surface-container text-dark-on-surface border border-dark-outline-variant font-mono text-mono-md';
+
+        const draftBadge = count > 0
+          ? `<span class="absolute -top-1.5 -right-1.5 min-w-[20px] h-5 px-1 rounded-full ${isSelected ? 'bg-dark-surface-container-highest text-dark-primary border border-dark-primary' : 'bg-dark-primary text-dark-on-primary'} font-mono text-mono-sm flex items-center justify-center tabular-nums">${count}</span>`
+          : (hasActiveOrder
+              ? `<span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-warning" aria-label="Active order"></span>`
+              : '');
+
+        return `<button type="button" onclick="selectTable('${t}')" class="${btnClass}">${t}${draftBadge}</button>`;
+      }).join('');
+    }
+
+    function renderDishes() {
+      const draft = getTableDraft(state.selectedTable);
+      document.getElementById('dishes-heading').textContent = `Add Dishes • ${state.selectedTable}`;
+
+      const list = document.getElementById('dish-list');
+      list.innerHTML = MENU_ITEMS.map(item => {
+        const q = draft[item.id] || 0;
+        const borderClass = q > 0 ? 'border-dark-primary/60' : 'border-dark-outline-variant';
+        return `
+          <article class="rounded-2xl bg-dark-surface-container border ${borderClass} p-3 flex items-center gap-gutter-md">
+            <img src="${item.image}" alt="${item.name}" class="w-16 h-16 rounded-xl object-cover shrink-0">
+            <div class="flex-1 min-w-0">
+              <h3 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">${item.name}</h3>
+              <span class="font-mono text-mono-sm text-dark-primary tabular-nums" data-design-text-token="mono-sm">ETB ${item.price.toLocaleString()}</span>
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+              <button type="button" onclick="adjustItem('${item.id}', -1)" aria-label="Decrease ${item.name}" class="w-8 h-8 rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant flex items-center justify-center">-</button>
+              <span class="font-mono text-mono-md text-dark-on-surface w-5 text-center tabular-nums">${q}</span>
+              <button type="button" onclick="adjustItem('${item.id}', 1)" aria-label="Increase ${item.name}" class="w-8 h-8 rounded-full bg-dark-surface-container-high text-dark-primary border border-dark-outline-variant flex items-center justify-center">+</button>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      const { count, total } = getDraftSummary(state.selectedTable);
+      document.getElementById('cart-meta').textContent = `Table ${state.selectedTable} • ${count} ${count === 1 ? 'item' : 'items'}`;
+      document.getElementById('cart-total').textContent = `ETB ${total.toLocaleString()}`;
+      document.getElementById('clear-draft-btn').hidden = count === 0;
+
+      const sendBtn = document.getElementById('send-order-btn');
+      sendBtn.disabled = count === 0;
+      sendBtn.className = count > 0
+        ? 'px-6 py-3 rounded-md bg-dark-primary text-dark-on-primary font-label text-label-lg transition-transform duration-state-change active:scale-95'
+        : 'px-6 py-3 rounded-md bg-dark-surface-container-high text-dark-on-surface-variant font-label text-label-lg opacity-60 cursor-not-allowed';
+    }
+
+    function renderOrders() {
+      document.getElementById('my-orders-badge').textContent = state.orders.length;
+
+      const filtered = state.orders.filter(o => {
+        if (state.orderFilter === 'active') return !o.status.startsWith('Paid');
+        if (state.orderFilter === 'paid') return o.status.startsWith('Paid');
+        return true;
+      });
+
+      const list = document.getElementById('orders-list');
+      if (filtered.length === 0) {
+        list.innerHTML = `
+          <div class="rounded-2xl bg-dark-surface-container border border-dashed border-dark-outline-variant p-6 text-center flex flex-col items-center gap-2">
+            <span class="material-symbols-outlined text-[28px] text-dark-primary" aria-hidden="true">receipt_long</span>
+            <p class="font-body text-body-sm text-dark-on-surface-variant">No orders in this view yet.</p>
+          </div>
+        `;
+        return;
+      }
+
+      list.innerHTML = filtered.map(o => {
+        const isPaid = o.status.startsWith('Paid');
+        const isServed = o.status === 'Served';
+        const pillClass = isPaid
+          ? 'bg-success/15 text-success'
+          : (isServed ? 'bg-dark-primary/20 text-dark-primary' : 'bg-warning/15 text-warning');
+
+        const footerAction = !isPaid && o.status === 'Preparing'
+          ? `<button type="button" onclick="markServed(${o.id})" class="px-3 py-1 rounded-md bg-dark-surface-container-high border border-dark-primary/40 text-dark-primary font-label text-label-sm">Mark Served</button>`
+          : `<span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">${isPaid ? o.timeLabel : 'Payment handled by Cashier'}</span>`;
+
+        return `
+          <article class="rounded-2xl bg-dark-surface-container border border-dark-outline-variant p-4 flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-mono text-mono-md ${isPaid ? 'text-dark-on-surface' : 'text-dark-primary'}" data-design-text-token="mono-md">Table ${o.table} • #${o.id}</span>
+              <span class="px-2.5 py-1 rounded-full ${pillClass} font-label text-label-sm">${o.status}</span>
+            </div>
+            <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">${o.itemsText}</p>
+            <div class="flex items-center justify-between pt-2 border-t border-dark-outline-variant">
+              ${footerAction}
+              <span class="font-mono text-mono-md text-dark-on-surface tabular-nums" data-design-text-token="mono-md">ETB ${o.total.toLocaleString()}</span>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function selectTable(tableId) {
+      state.selectedTable = tableId;
+      saveState();
+      renderTables();
+      renderDishes();
+    }
+
+    function adjustItem(itemId, delta) {
+      if (!state.drafts[state.selectedTable]) state.drafts[state.selectedTable] = {};
+      const current = state.drafts[state.selectedTable][itemId] || 0;
+      const next = Math.max(0, current + delta);
+      if (next === 0) {
+        delete state.drafts[state.selectedTable][itemId];
+      } else {
+        state.drafts[state.selectedTable][itemId] = next;
+      }
+      saveState();
+      renderTables();
+      renderDishes();
+    }
+
+    function clearCurrentDraft() {
+      delete state.drafts[state.selectedTable];
+      saveState();
+      renderTables();
+      renderDishes();
+      showToast(`Cleared draft for ${state.selectedTable}`);
+    }
+
+    function sendCurrentOrder() {
+      const draft = getTableDraft(state.selectedTable);
+      const { count, total } = getDraftSummary(state.selectedTable);
+      if (count === 0) return;
+
+      const summaryParts = [];
+      MENU_ITEMS.forEach(item => {
+        const q = draft[item.id] || 0;
+        if (q > 0) summaryParts.push(`${q}× ${item.name}`);
+      });
+
+      const orderId = state.nextOrderNum++;
+      state.orders.unshift({
+        id: orderId,
+        table: state.selectedTable,
+        status: 'Preparing',
+        itemsText: summaryParts.join(', '),
+        total,
+        timeLabel: 'Just now'
+      });
+
+      delete state.drafts[state.selectedTable];
+      saveState();
+      renderTables();
+      renderDishes();
+      renderOrders();
+      showToast(`Order #${orderId} (${state.selectedTable}) saved & sent`);
+    }
+
+    function markServed(orderId) {
+      const order = state.orders.find(o => o.id === orderId);
+      if (!order) return;
+      order.status = 'Served';
+      saveState();
+      renderTables();
+      renderOrders();
+      showToast(`Table ${order.table} #${orderId} marked Served`);
+    }
+
+    function setOrderFilter(filter) {
+      state.orderFilter = filter;
+      saveState();
+      ['all', 'active', 'paid'].forEach(f => {
+        const btn = document.getElementById('filter-' + f);
+        btn.className = f === filter
+          ? 'px-2.5 py-1 rounded-md bg-dark-primary text-dark-on-primary font-label text-label-sm'
+          : 'px-2.5 py-1 rounded-md text-dark-on-surface-variant font-label text-label-sm';
+      });
+      renderOrders();
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.hidden = false;
+      clearTimeout(window._t);
+      window._t = setTimeout(() => { t.hidden = true; }, 2200);
+    }
+
+    // Initialize from persisted state
+    renderTables();
+    renderDishes();
+    renderOrders();
+    setOrderFilter(state.orderFilter);
+  </script>
+
+
+</body></html>

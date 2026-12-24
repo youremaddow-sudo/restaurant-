@@ -1,0 +1,585 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Staff &amp; System Activities — Sheba Gold Lounge</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="fd77005eec47be55===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'gold': '#D4AF37',
+        'on-gold': '#1A1400',
+        'success': '#34D399',
+        'on-success': '#042F1E',
+        'warning': '#FBBF24',
+        'on-warning': '#2B1B00',
+        'light-primary': '#735C00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D4AF37',
+        'light-on-primary-container': '#241A00',
+        'light-secondary': '#6D5D2F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F7E1A6',
+        'light-on-secondary-container': '#241A00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#FFF8F0',
+        'light-on-background': '#1F1B13',
+        'light-surface': '#FFF8F0',
+        'light-surface-dim': '#E1D9CC',
+        'light-surface-bright': '#FFF8F0',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FBF3E5',
+        'light-surface-container': '#F5EDDF',
+        'light-surface-container-high': '#EFE7DA',
+        'light-surface-container-highest': '#EAE1D4',
+        'light-on-surface': '#1F1B13',
+        'light-on-surface-variant': '#4D4635',
+        'light-outline': '#7F7663',
+        'light-outline-variant': '#D0C5AF',
+        'dark-primary': '#F2CA50',
+        'dark-on-primary': '#241A00',
+        'dark-primary-container': '#D4AF37',
+        'dark-on-primary-container': '#1A1400',
+        'dark-secondary': '#DAC58D',
+        'dark-on-secondary': '#241A00',
+        'dark-secondary-container': '#3C2F05',
+        'dark-on-secondary-container': '#F7E1A6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0B0B0D',
+        'dark-on-background': '#F4EFE6',
+        'dark-surface': '#0B0B0D',
+        'dark-surface-dim': '#070709',
+        'dark-surface-bright': '#26262E',
+        'dark-surface-container-lowest': '#08080A',
+        'dark-surface-container-low': '#121216',
+        'dark-surface-container': '#18181D',
+        'dark-surface-container-high': '#202027',
+        'dark-surface-container-highest': '#2A2A33',
+        'dark-on-surface': '#F4EFE6',
+        'dark-on-surface-variant': '#B8B0A2',
+        'dark-outline': '#7E776B',
+        'dark-outline-variant': '#2E2E37',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Bodoni Moda"', 'sans-serif'],
+        'headline': ['"Bodoni Moda"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Reddit Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '260ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Reddit+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    body { font-family: "Raleway", sans-serif; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface min-h-screen">
+  <div class="min-h-screen w-full max-w-md mx-auto flex flex-col pb-24">
+
+    <!-- Shared Owner Header -->
+    <header class="sticky top-0 z-30 bg-dark-surface/95 border-b border-dark-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-md">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAvy0VJ1Qgg_UYf2pnw0xvLePskKQGwXytPiKDUMpL9liAigra0xqYGrahI9UncKJBzWJk2HuqyHVBVCPAe1Av2qoIjS3j8FBcbcG58-K4SfTRmGFRMfhyx2D6KYcmlImSEr1duIF0iBPjfl60NOOqUusyEGBnJI5KlpQOMT9SCMJRZgt1edtrhdTh2ISv6ayAP2jMSazc1BCorSbD4Ps979zdXIBI8h81QiQnSbOVtXzvgVrVk4Z-5" alt="Sheba Gold Lounge" class="w-10 h-10 rounded-lg object-cover border border-dark-primary" data-stitch-original-src="47651c3ac4e3e621===../../images/restaurant_logo.jpg">
+        <div class="flex flex-col">
+          <span class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">System Activities</span>
+          <span id="role-scope-subtitle" class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Manager View • All Live Logs</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="px-page-margin py-gutter-lg flex flex-col gap-gutter-lg">
+      <!-- Role-Based View Switcher -->
+      <section class="flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">Role Perspective</span>
+        <div role="tablist" aria-label="Role activity views" class="grid grid-cols-3 gap-gutter-xs p-1 rounded-xl bg-dark-surface-container border border-dark-outline-variant">
+          <button type="button" role="tab" aria-selected="true" data-role="manager" class="role-tab py-2 px-2 rounded-lg bg-dark-primary text-dark-on-primary font-label text-label-md text-center">Manager</button>
+          <button type="button" role="tab" aria-selected="false" data-role="waiter" class="role-tab py-2 px-2 rounded-lg text-dark-on-surface-variant font-label text-label-md text-center">Waiter</button>
+          <button type="button" role="tab" aria-selected="false" data-role="cashier" class="role-tab py-2 px-2 rounded-lg text-dark-on-surface-variant font-label text-label-md text-center">Cashier</button>
+        </div>
+      </section>
+
+      <!-- Role-Scoped Summary Metrics -->
+      <section id="metrics-grid" class="grid grid-cols-3 gap-gutter-sm"></section>
+
+      <!-- Interactive Activity Volume Graph -->
+      <article class="rounded-2xl bg-dark-surface-container border border-dark-primary/35 p-4 flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div>
+            <h2 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">Activity Volume</h2>
+            <p id="chart-readout" class="font-mono text-label-sm text-dark-primary tabular-nums mt-0.5" data-design-text-token="label-sm">19:00 • 11 events</p>
+          </div>
+          <div class="inline-flex p-0.5 rounded-lg bg-dark-surface-container-low border border-dark-outline-variant">
+            <button type="button" data-tf="today" class="tf-btn px-2.5 py-1 rounded-md bg-dark-primary text-dark-on-primary font-label text-label-sm">Today</button>
+            <button type="button" data-tf="week" class="tf-btn px-2.5 py-1 rounded-md text-dark-on-surface-variant font-label text-label-sm">Week</button>
+          </div>
+        </div>
+        <div id="volume-chart" class="grid grid-cols-6 gap-2 items-end h-28 pt-2"></div>
+      </article>
+
+      <!-- Payment Methods Breakdown (Manager & Cashier) -->
+      <article id="payment-breakdown-card" class="rounded-2xl bg-dark-surface-container border border-dark-outline-variant p-4 flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">Payment Breakdown</h2>
+          <span id="payment-total-label" class="font-mono text-label-md text-dark-primary tabular-nums" data-design-text-token="label-md">ETB 14,320</span>
+        </div>
+        <div id="payment-stacked-bar" class="w-full h-3 rounded-full bg-dark-surface-container-low overflow-hidden flex gap-0.5"></div>
+        <div id="payment-legend" class="grid grid-cols-3 gap-gutter-xs"></div>
+      </article>
+
+      <!-- Manager Sub-Filter (hidden on Waiter/Cashier personal views) -->
+      <section id="manager-filters" class="flex items-center gap-gutter-xs overflow-x-auto pb-1">
+        <button type="button" data-cat="all" class="cat-pill px-3.5 py-1.5 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm whitespace-nowrap">All Events</button>
+        <button type="button" data-cat="order" class="cat-pill px-3.5 py-1.5 rounded-full bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant font-label text-label-sm whitespace-nowrap">Orders</button>
+        <button type="button" data-cat="payment" class="cat-pill px-3.5 py-1.5 rounded-full bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant font-label text-label-sm whitespace-nowrap">Payments</button>
+        <button type="button" data-cat="system" class="cat-pill px-3.5 py-1.5 rounded-full bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant font-label text-label-sm whitespace-nowrap">Staff &amp; Menu</button>
+      </section>
+
+      <!-- Activity Log List -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 id="feed-heading" class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">All System Activities</h2>
+          <span id="feed-count" class="px-2.5 py-1 rounded-full bg-dark-primary/15 border border-dark-primary/40 text-dark-primary font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">7 logs</span>
+        </div>
+
+        <div id="activity-list" class="flex flex-col gap-gutter-sm"></div>
+      </section>
+    </main>
+
+    <!-- Shared Owner Bottom Nav -->
+    <nav aria-label="Owner navigation" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-30 bg-dark-surface-container-low border-t border-dark-outline-variant px-2 py-2 grid grid-cols-5">
+      <a href="../owner-dashboard/OwnerDashboard.html" class="flex flex-col items-center gap-1 py-1 text-dark-on-surface-variant">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">dashboard</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Home</span>
+      </a>
+      <a href="../owner-menu/OwnerMenu.html" class="flex flex-col items-center gap-1 py-1 text-dark-on-surface-variant">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">restaurant_menu</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Menu</span>
+      </a>
+      <a href="../cashier-orders/CashierOrders.html" class="flex flex-col items-center gap-1 py-1 text-dark-on-surface-variant">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">receipt_long</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Orders</span>
+      </a>
+      <a href="../owner-reports/OwnerReports.html" class="flex flex-col items-center gap-1 py-1 text-dark-on-surface-variant">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">bar_chart</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Reports</span>
+      </a>
+      <a href="../owner-staff/OwnerStaff.html" class="flex flex-col items-center gap-1 py-1 text-dark-primary">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">group</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Staff</span>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    const activities = [
+      {
+        id: 'a1',
+        actor: 'Yusuf Ahmed',
+        role: 'cashier',
+        category: 'payment',
+        icon: 'payments',
+        title: 'Settled Order #1042 via eBirr',
+        detail: 'Table 04 • Verified digital receipt',
+        amount: 'ETB 2,450',
+        status: 'Paid',
+        time: '19:42'
+      },
+      {
+        id: 'a2',
+        actor: 'Dawit Kebede',
+        role: 'waiter',
+        category: 'order',
+        icon: 'room_service',
+        title: 'Sent Order #1042 to Kitchen',
+        detail: 'Table 04 • 2x Doro Wat Royal, 1x Tej Spritz',
+        amount: 'ETB 2,380',
+        status: 'Kitchen',
+        time: '19:36'
+      },
+      {
+        id: 'a3',
+        actor: 'Owner Admin',
+        role: 'manager',
+        category: 'system',
+        icon: 'person_add',
+        title: 'Added Staff Access • Selam T.',
+        detail: 'Waiter role assigned under code SHB-4829',
+        amount: '',
+        status: 'Access',
+        time: '19:15'
+      },
+      {
+        id: 'a4',
+        actor: 'Yusuf Ahmed',
+        role: 'cashier',
+        category: 'payment',
+        icon: 'account_balance',
+        title: 'Settled Order #1039 via CBE',
+        detail: 'Table 07 • Bank transfer confirmed',
+        amount: 'ETB 3,120',
+        status: 'Paid',
+        time: '18:54'
+      },
+      {
+        id: 'a5',
+        actor: 'Dawit Kebede',
+        role: 'waiter',
+        category: 'order',
+        icon: 'table_restaurant',
+        title: 'Opened Table 02 & Added Items',
+        detail: 'Kitfo Special, Spiced Cardamom Tea',
+        amount: 'ETB 1,340',
+        status: 'Active',
+        time: '18:40'
+      },
+      {
+        id: 'a6',
+        actor: 'Yusuf Ahmed',
+        role: 'cashier',
+        category: 'payment',
+        icon: 'local_atm',
+        title: 'Settled Order #1035 via Cash',
+        detail: 'Table 01 • Drawer reconciled',
+        amount: 'ETB 1,850',
+        status: 'Paid',
+        time: '18:12'
+      },
+      {
+        id: 'a7',
+        actor: 'Dawit Kebede',
+        role: 'waiter',
+        category: 'order',
+        icon: 'check_circle',
+        title: 'Delivered Order #1035',
+        detail: 'Table 01 • Marked served to guest',
+        amount: 'ETB 1,850',
+        status: 'Served',
+        time: '17:58'
+      }
+    ];
+
+    const volumeSeries = {
+      manager: {
+        today: [
+          { label: '12h', count: 4 },
+          { label: '14h', count: 6 },
+          { label: '16h', count: 5 },
+          { label: '18h', count: 9 },
+          { label: '19h', count: 11 },
+          { label: '20h', count: 8 }
+        ],
+        week: [
+          { label: 'Mon', count: 22 },
+          { label: 'Tue', count: 26 },
+          { label: 'Wed', count: 31 },
+          { label: 'Thu', count: 29 },
+          { label: 'Fri', count: 44 },
+          { label: 'Sat', count: 52 }
+        ]
+      },
+      waiter: {
+        today: [
+          { label: '12h', count: 2 },
+          { label: '14h', count: 3 },
+          { label: '16h', count: 2 },
+          { label: '18h', count: 4 },
+          { label: '19h', count: 5 },
+          { label: '20h', count: 3 }
+        ],
+        week: [
+          { label: 'Mon', count: 10 },
+          { label: 'Tue', count: 12 },
+          { label: 'Wed', count: 14 },
+          { label: 'Thu', count: 13 },
+          { label: 'Fri', count: 19 },
+          { label: 'Sat', count: 24 }
+        ]
+      },
+      cashier: {
+        today: [
+          { label: '12h', count: 1 },
+          { label: '14h', count: 2 },
+          { label: '16h', count: 2 },
+          { label: '18h', count: 3 },
+          { label: '19h', count: 4 },
+          { label: '20h', count: 3 }
+        ],
+        week: [
+          { label: 'Mon', count: 8 },
+          { label: 'Tue', count: 10 },
+          { label: 'Wed', count: 12 },
+          { label: 'Thu', count: 11 },
+          { label: 'Fri', count: 17 },
+          { label: 'Sat', count: 21 }
+        ]
+      }
+    };
+
+    const paymentBreakdown = {
+      manager: {
+        total: 'ETB 14,320',
+        items: [
+          { label: 'eBirr', pct: 46, amount: 'ETB 6,580', barClass: 'bg-dark-primary', dotClass: 'bg-dark-primary', textClass: 'text-dark-primary' },
+          { label: 'Cash', pct: 28, amount: 'ETB 4,010', barClass: 'bg-success', dotClass: 'bg-success', textClass: 'text-success' },
+          { label: 'Bank (CBE)', pct: 26, amount: 'ETB 3,730', barClass: 'bg-dark-on-surface', dotClass: 'bg-dark-on-surface', textClass: 'text-dark-on-surface' }
+        ]
+      },
+      cashier: {
+        total: 'ETB 7,420',
+        items: [
+          { label: 'eBirr', pct: 42, amount: 'ETB 3,120', barClass: 'bg-dark-primary', dotClass: 'bg-dark-primary', textClass: 'text-dark-primary' },
+          { label: 'Cash', pct: 25, amount: 'ETB 1,850', barClass: 'bg-success', dotClass: 'bg-success', textClass: 'text-success' },
+          { label: 'Bank (CBE)', pct: 33, amount: 'ETB 2,450', barClass: 'bg-dark-on-surface', dotClass: 'bg-dark-on-surface', textClass: 'text-dark-on-surface' }
+        ]
+      }
+    };
+
+    const roleConfig = {
+      manager: {
+        subtitle: 'Manager View • All Live Logs',
+        heading: 'All System Activities',
+        metrics: [
+          { label: 'Total Events', value: '28' },
+          { label: 'Orders', value: '18' },
+          { label: 'Settled', value: 'ETB 14.3k' }
+        ]
+      },
+      waiter: {
+        subtitle: 'Dawit Kebede • My Order Logs',
+        heading: 'My Table & Order Logs',
+        metrics: [
+          { label: 'My Orders', value: '12' },
+          { label: 'Tables Served', value: '6' },
+          { label: 'Avg Ticket', value: 'ETB 1,856' }
+        ]
+      },
+      cashier: {
+        subtitle: 'Yusuf Ahmed • My Payment Logs',
+        heading: 'My Transaction Logs',
+        metrics: [
+          { label: 'Payments', value: '9' },
+          { label: 'eBirr / CBE', value: '6' },
+          { label: 'Collected', value: 'ETB 7,420' }
+        ]
+      }
+    };
+
+    let currentRole = 'manager';
+    let currentCategory = 'all';
+    let currentTimeframe = 'today';
+    let selectedBarIndex = 4;
+
+    function renderCharts() {
+      const series = volumeSeries[currentRole][currentTimeframe];
+      if (selectedBarIndex >= series.length) selectedBarIndex = series.length - 1;
+      const maxCount = Math.max(...series.map(s => s.count), 1);
+
+      const activePoint = series[selectedBarIndex];
+      document.getElementById('chart-readout').textContent = `${activePoint.label} • ${activePoint.count} events`;
+
+      document.getElementById('volume-chart').innerHTML = series.map((pt, idx) => {
+        const pct = Math.max(18, Math.round((pt.count / maxCount) * 100));
+        const isSelected = idx === selectedBarIndex;
+        const barColor = isSelected ? 'bg-dark-primary' : 'bg-dark-primary/30 hover:bg-dark-primary/60';
+        const labelColor = isSelected ? 'text-dark-primary' : 'text-dark-on-surface-variant';
+        return `
+          <button type="button" onclick="selectChartBar(${idx})" class="flex flex-col items-center justify-end gap-1.5 h-full group focus:outline-none">
+            <div class="w-full flex-1 flex items-end">
+              <div style="height: ${pct}%;" class="w-full rounded-t-md ${barColor} transition-colors"></div>
+            </div>
+            <span class="font-mono text-label-sm ${labelColor} tabular-nums">${pt.label}</span>
+          </button>
+        `;
+      }).join('');
+
+      const payCard = document.getElementById('payment-breakdown-card');
+      if (currentRole === 'waiter') {
+        payCard.hidden = true;
+      } else {
+        payCard.hidden = false;
+        const data = paymentBreakdown[currentRole];
+        document.getElementById('payment-total-label').textContent = data.total;
+        document.getElementById('payment-stacked-bar').innerHTML = data.items.map(it =>
+          `<div style="width: ${it.pct}%;" class="h-full ${it.barClass}"></div>`
+        ).join('');
+        document.getElementById('payment-legend').innerHTML = data.items.map(it => `
+          <div class="rounded-xl bg-dark-surface-container-low border border-dark-outline-variant p-2.5 flex flex-col gap-0.5">
+            <div class="flex items-center gap-1.5">
+              <span class="w-2 h-2 rounded-full ${it.dotClass} shrink-0"></span>
+              <span class="font-label text-label-sm text-dark-on-surface-variant">${it.label}</span>
+            </div>
+            <span class="font-mono text-label-md ${it.textClass} tabular-nums">${it.pct}%</span>
+            <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums">${it.amount}</span>
+          </div>
+        `).join('');
+      }
+    }
+
+    function selectChartBar(idx) {
+      selectedBarIndex = idx;
+      renderCharts();
+    }
+
+    function renderView() {
+      const cfg = roleConfig[currentRole];
+      document.getElementById('role-scope-subtitle').textContent = cfg.subtitle;
+      document.getElementById('feed-heading').textContent = cfg.heading;
+
+      document.getElementById('manager-filters').hidden = currentRole !== 'manager';
+
+      document.getElementById('metrics-grid').innerHTML = cfg.metrics.map(m => `
+        <article class="rounded-xl bg-dark-surface-container border border-dark-outline-variant p-3 flex flex-col gap-1">
+          <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">${m.label}</span>
+          <span class="font-mono text-title-md text-dark-primary tabular-nums" data-design-text-token="title-md">${m.value}</span>
+        </article>
+      `).join('');
+
+      renderCharts();
+
+      const filtered = activities.filter(a => {
+        if (currentRole === 'waiter') return a.role === 'waiter';
+        if (currentRole === 'cashier') return a.role === 'cashier';
+        return currentCategory === 'all' || a.category === currentCategory;
+      });
+
+      document.getElementById('feed-count').textContent = `${filtered.length} ${filtered.length === 1 ? 'log' : 'logs'}`;
+
+      document.getElementById('activity-list').innerHTML = filtered.map(a => `
+        <article class="rounded-xl bg-dark-surface-container border border-dark-outline-variant p-4 flex items-start justify-between gap-gutter-sm">
+          <div class="flex items-start gap-3 min-w-0">
+            <div class="w-10 h-10 shrink-0 rounded-xl bg-dark-surface-container-high border border-dark-primary/40 text-dark-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">${a.icon}</span>
+            </div>
+            <div class="min-w-0 flex flex-col gap-0.5">
+              <h3 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">${a.title}</h3>
+              <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">${a.detail}</p>
+              <div class="flex items-center gap-2 pt-1">
+                <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-dark-primary" data-design-text-token="label-sm">
+                  <span class="w-1.5 h-1.5 rounded-full bg-dark-primary"></span>
+                  <span>${a.status}</span>
+                </span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant">• ${a.actor}</span>
+              </div>
+            </div>
+          </div>
+          <div class="flex flex-col items-end gap-1 shrink-0">
+            <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="label-sm">${a.time}</span>
+            ${a.amount ? `<span class="font-mono text-label-md text-dark-primary tabular-nums" data-design-text-token="label-md">${a.amount}</span>` : ''}
+          </div>
+        </article>
+      `).join('');
+    }
+
+    document.querySelectorAll('.tf-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        currentTimeframe = btn.dataset.tf;
+        document.querySelectorAll('.tf-btn').forEach(b => {
+          b.className = b === btn
+            ? 'tf-btn px-2.5 py-1 rounded-md bg-dark-primary text-dark-on-primary font-label text-label-sm'
+            : 'tf-btn px-2.5 py-1 rounded-md text-dark-on-surface-variant font-label text-label-sm';
+        });
+        renderCharts();
+      });
+    });
+
+    document.querySelectorAll('.role-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        currentRole = tab.dataset.role;
+        document.querySelectorAll('.role-tab').forEach(t => {
+          const sel = t === tab;
+          t.setAttribute('aria-selected', sel);
+          t.className = sel
+            ? 'role-tab py-2 px-2 rounded-lg bg-dark-primary text-dark-on-primary font-label text-label-md text-center'
+            : 'role-tab py-2 px-2 rounded-lg text-dark-on-surface-variant font-label text-label-md text-center';
+        });
+        renderView();
+      });
+    });
+
+    document.querySelectorAll('.cat-pill').forEach(pill => {
+      pill.addEventListener('click', () => {
+        currentCategory = pill.dataset.cat;
+        document.querySelectorAll('.cat-pill').forEach(p => {
+          p.className = p === pill
+            ? 'cat-pill px-3.5 py-1.5 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm whitespace-nowrap'
+            : 'cat-pill px-3.5 py-1.5 rounded-full bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant font-label text-label-sm whitespace-nowrap';
+        });
+        renderView();
+      });
+    });
+
+    renderView();
+  </script>
+
+
+</body></html>

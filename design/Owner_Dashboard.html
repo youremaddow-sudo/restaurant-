@@ -1,0 +1,489 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Owner Dashboard — Sheba Gold Lounge</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="fd77005eec47be55===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'gold': '#D4AF37',
+        'on-gold': '#1A1400',
+        'success': '#34D399',
+        'on-success': '#042F1E',
+        'warning': '#FBBF24',
+        'on-warning': '#2B1B00',
+        'light-primary': '#735C00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D4AF37',
+        'light-on-primary-container': '#241A00',
+        'light-secondary': '#6D5D2F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F7E1A6',
+        'light-on-secondary-container': '#241A00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#FFF8F0',
+        'light-on-background': '#1F1B13',
+        'light-surface': '#FFF8F0',
+        'light-surface-dim': '#E1D9CC',
+        'light-surface-bright': '#FFF8F0',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FBF3E5',
+        'light-surface-container': '#F5EDDF',
+        'light-surface-container-high': '#EFE7DA',
+        'light-surface-container-highest': '#EAE1D4',
+        'light-on-surface': '#1F1B13',
+        'light-on-surface-variant': '#4D4635',
+        'light-outline': '#7F7663',
+        'light-outline-variant': '#D0C5AF',
+        'dark-primary': '#F2CA50',
+        'dark-on-primary': '#241A00',
+        'dark-primary-container': '#D4AF37',
+        'dark-on-primary-container': '#1A1400',
+        'dark-secondary': '#DAC58D',
+        'dark-on-secondary': '#241A00',
+        'dark-secondary-container': '#3C2F05',
+        'dark-on-secondary-container': '#F7E1A6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0B0B0D',
+        'dark-on-background': '#F4EFE6',
+        'dark-surface': '#0B0B0D',
+        'dark-surface-dim': '#070709',
+        'dark-surface-bright': '#26262E',
+        'dark-surface-container-lowest': '#08080A',
+        'dark-surface-container-low': '#121216',
+        'dark-surface-container': '#18181D',
+        'dark-surface-container-high': '#202027',
+        'dark-surface-container-highest': '#2A2A33',
+        'dark-on-surface': '#F4EFE6',
+        'dark-on-surface-variant': '#B8B0A2',
+        'dark-outline': '#7E776B',
+        'dark-outline-variant': '#2E2E37',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Bodoni Moda"', 'sans-serif'],
+        'headline': ['"Bodoni Moda"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Reddit Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '260ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Reddit+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;600;700&amp;family=Noto+Sans+Ethiopic:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    body { font-family: "Raleway", "Noto Sans Arabic", "Noto Sans Ethiopic", sans-serif; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface min-h-screen">
+  <div class="min-h-screen w-full max-w-md mx-auto flex flex-col pb-24">
+
+    <!-- Shared Owner Header -->
+    <header class="sticky top-0 z-30 bg-dark-surface/95 border-b border-dark-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-md">
+        <img id="header-logo-img" src="https://lh3.googleusercontent.com/aida/ALJJyrAvy0VJ1Qgg_UYf2pnw0xvLePskKQGwXytPiKDUMpL9liAigra0xqYGrahI9UncKJBzWJk2HuqyHVBVCPAe1Av2qoIjS3j8FBcbcG58-K4SfTRmGFRMfhyx2D6KYcmlImSEr1duIF0iBPjfl60NOOqUusyEGBnJI5KlpQOMT9SCMJRZgt1edtrhdTh2ISv6ayAP2jMSazc1BCorSbD4Ps979zdXIBI8h81QiQnSbOVtXzvgVrVk4Z-5" alt="Sheba Gold Lounge" class="w-10 h-10 rounded-lg object-cover border border-dark-primary" data-stitch-original-src="47651c3ac4e3e621===../../images/restaurant_logo.jpg">
+        <div class="flex flex-col">
+          <span id="header-biz-name" class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Sheba Gold</span>
+          <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Addis Ababa • Owner</span>
+        </div>
+      </div>
+      <div class="flex items-center gap-gutter-xs">
+        <button type="button" id="lang-cycle" class="px-3 py-1.5 rounded-full bg-dark-surface-container border border-dark-outline-variant text-dark-primary font-label text-label-sm">
+          <span data-design-text-token="label-sm" id="lang-label">EN</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="px-page-margin py-gutter-lg flex flex-col gap-gutter-xl">
+      <!-- Today's Snapshot Hero with Dynamic Revenue Sparkline -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-baseline justify-between">
+          <h1 class="font-headline text-headline-lg-mobile text-dark-on-surface" data-design-text-token="headline-lg-mobile" data-i18n="dashTitle">Today&#39;s Pulse</h1>
+          <span class="font-mono text-mono-sm text-dark-primary" data-design-text-token="mono-sm">Dec 24</span>
+        </div>
+
+        <!-- Primary Sales & Trend Card -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-2xl bg-dark-surface-container border border-dark-primary/40 p-5 flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md" data-i18n="todaySales">Daily Sales &amp; Trend</span>
+            <div class="inline-flex p-0.5 rounded-lg bg-dark-surface-container-low border border-dark-outline-variant">
+              <button type="button" data-range="today" class="trend-tab px-2.5 py-1 rounded-md bg-dark-primary text-dark-on-primary font-label text-label-sm">Today</button>
+              <button type="button" data-range="week" class="trend-tab px-2.5 py-1 rounded-md text-dark-on-surface-variant font-label text-label-sm">7D</button>
+            </div>
+          </div>
+
+          <div class="flex items-end justify-between gap-3">
+            <div>
+              <p id="hero-sales-value" class="font-mono text-display-lg-mobile text-dark-primary tabular-nums" data-design-text-token="display-lg-mobile">ETB 48,650</p>
+              <span id="hero-trend-delta" class="inline-flex items-center gap-1 mt-1 px-2.5 py-0.5 rounded-full bg-success/15 text-success font-label text-label-sm">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">trending_up</span>
+                <span data-design-text-token="label-sm">+18.4% vs avg</span>
+              </span>
+            </div>
+            <span id="chart-active-point" class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="label-sm">Peak 19h</span>
+          </div>
+
+          <!-- Interactive Daily Sales / Revenue Bar Chart -->
+          <div id="sales-trend-chart" class="grid grid-cols-6 gap-2 items-end h-28 pt-2"></div>
+
+          <div class="grid grid-cols-2 gap-gutter-md pt-gutter-md border-t border-dark-outline-variant">
+            <div class="flex flex-col gap-0.5">
+              <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm" data-i18n="ordersCount">Orders</span>
+              <span id="hero-orders-count" class="font-mono text-mono-lg text-dark-on-surface tabular-nums" data-design-text-token="mono-lg">64</span>
+            </div>
+            <div class="flex flex-col gap-0.5">
+              <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm" data-i18n="topWaiter">Top Waiter</span>
+              <span class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">Dawit K.</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Payment Method Proportions Donut Card -->
+        <article class="rounded-2xl bg-dark-surface-container border border-dark-outline-variant p-5 flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h2 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg" data-i18n="payMix">Payment Proportions</h2>
+            <span class="font-mono text-label-sm text-dark-primary tabular-nums" data-design-text-token="label-sm">100% Settled</span>
+          </div>
+
+          <div class="flex items-center gap-5">
+            <div class="relative w-28 h-28 shrink-0 flex items-center justify-center">
+              <svg viewBox="0 0 100 100" class="w-full h-full -rotate-90" aria-hidden="true">
+                <circle cx="50" cy="50" r="38" fill="none" stroke-width="12" class="text-dark-surface-container-low stroke-current"></circle>
+                <circle cx="50" cy="50" r="38" fill="none" stroke-width="12" stroke-dasharray="114.6 238.8" stroke-dashoffset="0" class="text-dark-primary stroke-current"></circle>
+                <circle cx="50" cy="50" r="38" fill="none" stroke-width="12" stroke-dasharray="71.6 238.8" stroke-dashoffset="-114.6" class="text-success stroke-current"></circle>
+                <circle cx="50" cy="50" r="38" fill="none" stroke-width="12" stroke-dasharray="52.6 238.8" stroke-dashoffset="-186.2" class="text-dark-on-surface stroke-current"></circle>
+              </svg>
+              <div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+                <span class="font-mono text-title-md text-dark-primary tabular-nums">48%</span>
+                <span class="font-label text-label-sm text-dark-on-surface-variant">eBirr</span>
+              </div>
+            </div>
+
+            <div class="flex-1 flex flex-col gap-2.5 min-w-0">
+              <div class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-2 font-label text-label-sm text-dark-on-surface shrink-0">
+                  <span class="w-2.5 h-2.5 rounded-full bg-dark-primary"></span>
+                  <span>eBirr</span>
+                </span>
+                <span class="font-mono text-label-sm text-dark-primary tabular-nums">48% • 23.4k</span>
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-2 font-label text-label-sm text-dark-on-surface shrink-0">
+                  <span class="w-2.5 h-2.5 rounded-full bg-success"></span>
+                  <span>Cash</span>
+                </span>
+                <span class="font-mono text-label-sm text-success tabular-nums">30% • 14.6k</span>
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-2 font-label text-label-sm text-dark-on-surface shrink-0">
+                  <span class="w-2.5 h-2.5 rounded-full bg-dark-on-surface"></span>
+                  <span>CBE Bank</span>
+                </span>
+                <span class="font-mono text-label-sm text-dark-on-surface tabular-nums">22% • 10.7k</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Brand & Profile Customization -->
+      <section class="flex flex-col gap-gutter-md">
+        <h2 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg" data-i18n="brandProfile">Brand Customization</h2>
+        <form onsubmit="saveBrandProfile(event)" class="rounded-2xl bg-dark-surface-container border border-dark-outline-variant p-5 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-4">
+            <img id="profile-logo-preview" src="https://lh3.googleusercontent.com/aida/ALJJyrAvy0VJ1Qgg_UYf2pnw0xvLePskKQGwXytPiKDUMpL9liAigra0xqYGrahI9UncKJBzWJk2HuqyHVBVCPAe1Av2qoIjS3j8FBcbcG58-K4SfTRmGFRMfhyx2D6KYcmlImSEr1duIF0iBPjfl60NOOqUusyEGBnJI5KlpQOMT9SCMJRZgt1edtrhdTh2ISv6ayAP2jMSazc1BCorSbD4Ps979zdXIBI8h81QiQnSbOVtXzvgVrVk4Z-5" alt="Restaurant Logo" class="w-14 h-14 rounded-xl object-cover border border-dark-primary shrink-0" data-stitch-original-src="47651c3ac4e3e621===../../images/restaurant_logo.jpg">
+            <div class="flex-1 flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-dark-on-surface" data-design-text-token="label-md">Restaurant Logo</span>
+              <label for="logo-upload-input" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-lg bg-dark-surface-container-high border border-dark-primary/40 text-dark-primary font-label text-label-sm cursor-pointer w-fit">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">upload</span>
+                <span>Upload New Logo</span>
+              </label>
+              <input id="logo-upload-input" type="file" accept="image/*" class="hidden">
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="biz-name-input" class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">Business Name</label>
+            <div class="flex items-center gap-2">
+              <input id="biz-name-input" type="text" value="Sheba Gold" required class="flex-1 rounded-xl bg-dark-surface-container-low border border-dark-outline-variant px-4 py-2.5 font-body text-body-md text-dark-on-surface focus:outline-none focus:ring-2 focus:ring-dark-primary">
+              <button type="submit" class="px-4 py-2.5 rounded-xl bg-dark-primary text-dark-on-primary font-label text-label-md shrink-0">Save</button>
+            </div>
+          </div>
+        </form>
+      </section>
+
+      <!-- Quick Actions -->
+      <section class="flex flex-col gap-gutter-md">
+        <h2 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg" data-i18n="quickActions">Quick Actions</h2>
+        <div class="grid grid-cols-3 gap-gutter-sm">
+          <a href="../owner-menu/OwnerMenu.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-xl bg-dark-surface-container border border-dark-outline-variant p-3.5 flex flex-col items-center text-center gap-2 transition-transform duration-state-change active:scale-95">
+            <span class="w-10 h-10 rounded-full bg-dark-primary text-dark-on-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">add</span>
+            </span>
+            <span class="font-label text-label-sm text-dark-on-surface" data-design-text-token="label-sm" data-i18n="addDish">Add Dish</span>
+          </a>
+          <a href="../owner-qr/OwnerQrMenu.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-xl bg-dark-surface-container border border-dark-outline-variant p-3.5 flex flex-col items-center text-center gap-2 transition-transform duration-state-change active:scale-95">
+            <span class="w-10 h-10 rounded-full bg-dark-surface-container-high text-dark-primary border border-dark-outline-variant flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">qr_code_2</span>
+            </span>
+            <span class="font-label text-label-sm text-dark-on-surface" data-design-text-token="label-sm" data-i18n="qrMenu">Menu QR</span>
+          </a>
+          <a href="../owner-staff/OwnerStaff.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-xl bg-dark-surface-container border border-dark-outline-variant p-3.5 flex flex-col items-center text-center gap-2 transition-transform duration-state-change active:scale-95">
+            <span class="w-10 h-10 rounded-full bg-dark-surface-container-high text-dark-primary border border-dark-outline-variant flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">group_add</span>
+            </span>
+            <span class="font-label text-label-sm text-dark-on-surface" data-design-text-token="label-sm" data-i18n="inviteStaff">Invite Code</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Top Selling Dishes Today -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg" data-i18n="topDishes">Signature Bestsellers</h2>
+          <a href="../owner-menu/OwnerMenu.html" class="font-label text-label-md text-dark-primary" data-design-text-token="label-md" data-i18n="viewMenu">Menu</a>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <article class="rounded-xl bg-dark-surface-container border border-dark-outline-variant p-3 flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDkQLnStFlTF05lSG_7oLHtuOGP6yscleZ2Y3HjLW0ke1iVj3sVh5DjbqGWRmqqGxNkJ9UusjuYnvyOsDOJTzS4MmP2PTHefQDU05gfezoxChYp1ELUhARFhSEHpFJu8SMg8vpSd4_TnEspnrDQ6Az6ZoDv4KZDdFX9x5KJ-L_8mEI15kzTmWwe-Ndd_ACTCz3Pzd7FtOTKyekC4Ce8AnIcVwpmkEnyxSvxh1owelGjrrwESw4" alt="Doro Wat Royal" class="w-16 h-16 rounded-lg object-cover shrink-0" data-stitch-original-src="e772db4853585a32===../../images/dish_doro_wat.jpg">
+            <div class="flex-1 min-w-0">
+              <h3 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">Doro Wat Royal</h3>
+              <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">22 orders today</p>
+            </div>
+            <span class="font-mono text-mono-md text-dark-primary tabular-nums" data-design-text-token="mono-md">ETB 950</span>
+          </article>
+
+          <article class="rounded-xl bg-dark-surface-container border border-dark-outline-variant p-3 flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBebbTBm8J4d-FlHgT3yRqOt9FS1ZeKTRoM16xB4vrIRrIJg45Jnx7tZrj-0nahzTL-9YeDVNg9wIiykSS3ITeYFUfAynpgmhw_KQFKS6ruzkY0HVzES-XO3mvu1qCNHs-XwQJ3sfzEQ3hfVQayr_dJTfcoKWgbzUlWxB7MZpeBTzq1DwCiFiH8KH_OyeJWIlpyJc-E_5FLmGgryubHUdDjBGBWEcdo6RtKEQqXXQPsnMsIEAm6-S-YB42B" alt="Kitfo Special" class="w-16 h-16 rounded-lg object-cover shrink-0" data-stitch-original-src="61c1f39bfa0de878===../../images/dish_kitfo_special.jpg">
+            <div class="flex-1 min-w-0">
+              <h3 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">Kitfo Special</h3>
+              <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">18 orders today</p>
+            </div>
+            <span class="font-mono text-mono-md text-dark-primary tabular-nums" data-design-text-token="mono-md">ETB 1,100</span>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Owner Bottom Nav -->
+    <nav aria-label="Owner navigation" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-30 bg-dark-surface-container-low border-t border-dark-outline-variant px-2 py-2 grid grid-cols-5">
+      <a href="../owner-dashboard/OwnerDashboard.html" class="flex flex-col items-center gap-1 py-1 text-dark-primary">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">dashboard</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Home</span>
+      </a>
+      <a href="../owner-menu/OwnerMenu.html" class="flex flex-col items-center gap-1 py-1 text-dark-on-surface-variant">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">restaurant_menu</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Menu</span>
+      </a>
+      <a href="../cashier-orders/CashierOrders.html" class="flex flex-col items-center gap-1 py-1 text-dark-on-surface-variant">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">receipt_long</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Orders</span>
+      </a>
+      <a href="../owner-reports/OwnerReports.html" class="flex flex-col items-center gap-1 py-1 text-dark-on-surface-variant">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">bar_chart</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Reports</span>
+      </a>
+      <a href="../owner-staff/OwnerStaff.html" class="flex flex-col items-center gap-1 py-1 text-dark-on-surface-variant">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">group</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Staff</span>
+      </a>
+    </nav>
+  </div>
+
+  <div id="toast" hidden class="fixed bottom-24 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-full bg-dark-surface-container-highest text-dark-primary border border-dark-primary font-label text-label-md whitespace-nowrap"></div>
+
+  <script>
+    const trendData = {
+      today: {
+        total: 'ETB 48,650',
+        orders: '64',
+        points: [
+          { label: '12h', val: 5200 },
+          { label: '14h', val: 7800 },
+          { label: '16h', val: 6400 },
+          { label: '18h', val: 9500 },
+          { label: '19h', val: 11850 },
+          { label: '20h', val: 7900 }
+        ]
+      },
+      week: {
+        total: 'ETB 294,400',
+        orders: '382',
+        points: [
+          { label: 'Mon', val: 32000 },
+          { label: 'Tue', val: 38500 },
+          { label: 'Wed', val: 44200 },
+          { label: 'Thu', val: 41800 },
+          { label: 'Fri', val: 64900 },
+          { label: 'Sat', val: 73000 }
+        ]
+      }
+    };
+
+    let activeRange = 'today';
+    let activeTrendIdx = 4;
+
+    function renderSalesChart() {
+      const data = trendData[activeRange];
+      document.getElementById('hero-sales-value').textContent = data.total;
+      document.getElementById('hero-orders-count').textContent = data.orders;
+
+      const pts = data.points;
+      if (activeTrendIdx >= pts.length) activeTrendIdx = pts.length - 1;
+      const maxV = Math.max(...pts.map(p => p.val), 1);
+      const sel = pts[activeTrendIdx];
+      document.getElementById('chart-active-point').textContent = `${sel.label} • ETB ${sel.val.toLocaleString()}`;
+
+      document.getElementById('sales-trend-chart').innerHTML = pts.map((p, i) => {
+        const hPct = Math.max(20, Math.round((p.val / maxV) * 100));
+        const active = i === activeTrendIdx;
+        return `
+          <button type="button" onclick="pickTrendBar(${i})" class="flex flex-col items-center justify-end gap-1.5 h-full focus:outline-none">
+            <div class="w-full flex-1 flex items-end">
+              <div style="height: ${hPct}%;" class="w-full rounded-t-md ${active ? 'bg-dark-primary' : 'bg-dark-primary/30 hover:bg-dark-primary/60'} transition-colors"></div>
+            </div>
+            <span class="font-mono text-label-sm ${active ? 'text-dark-primary' : 'text-dark-on-surface-variant'} tabular-nums">${p.label}</span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function pickTrendBar(i) {
+      activeTrendIdx = i;
+      renderSalesChart();
+    }
+
+    document.querySelectorAll('.trend-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeRange = btn.dataset.range;
+        document.querySelectorAll('.trend-tab').forEach(b => {
+          b.className = b === btn
+            ? 'trend-tab px-2.5 py-1 rounded-md bg-dark-primary text-dark-on-primary font-label text-label-sm'
+            : 'trend-tab px-2.5 py-1 rounded-md text-dark-on-surface-variant font-label text-label-sm';
+        });
+        renderSalesChart();
+      });
+    });
+
+    document.getElementById('logo-upload-input').addEventListener('change', (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        document.getElementById('profile-logo-preview').src = ev.target.result;
+        document.getElementById('header-logo-img').src = ev.target.result;
+        showToast('Restaurant logo updated');
+      };
+      reader.readAsDataURL(file);
+    });
+
+    function saveBrandProfile(e) {
+      e.preventDefault();
+      const val = document.getElementById('biz-name-input').value.trim();
+      if (!val) return;
+      document.getElementById('header-biz-name').textContent = val;
+      showToast(`Brand updated to ${val}`);
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.hidden = false;
+      clearTimeout(window._t);
+      window._t = setTimeout(() => { t.hidden = true; }, 2200);
+    }
+
+    const langs = ['en', 'ar', 'am', 'so'];
+    const labels = { en: 'EN', ar: 'AR', am: 'AM', so: 'SO' };
+    const copy = {
+      en: { dashTitle: "Today's Pulse", todaySales: "Daily Sales & Trend", ordersCount: 'Orders', topWaiter: 'Top Waiter', payMix: 'Payment Proportions', brandProfile: 'Brand Customization', quickActions: 'Quick Actions', addDish: 'Add Dish', qrMenu: 'Menu QR', inviteStaff: 'Invite Code', topDishes: 'Signature Bestsellers', viewMenu: 'Menu' },
+      ar: { dashTitle: 'ملخص اليوم', todaySales: 'المبيعات اليومية والاتجاه', ordersCount: 'الطلبات', topWaiter: 'أفضل نادل', payMix: 'نسب الدفع', brandProfile: 'تخصيص العلامة التجارية', quickActions: 'إجراءات سريعة', addDish: 'إضافة طبق', qrMenu: 'رمز القائمة', inviteStaff: 'رمز الدعوة', topDishes: 'الأطباق الأكثر طلباً', viewMenu: 'القائمة' },
+      am: { dashTitle: 'የዛሬ ሁኔታ', todaySales: 'የዕለት ሽያጭ እና አዝማሚያ', ordersCount: 'ትዕዛዞች', topWaiter: 'ምርጥ አስተናጋጅ', payMix: 'የክፍያ ድርሻ', brandProfile: 'የምርት ስም ማስተካከያ', quickActions: 'ፈጣን እርምጃዎች', addDish: 'ምግብ ጨምር', qrMenu: 'የሜኑ QR', inviteStaff: 'የጥሪ ኮድ', topDishes: 'ተወዳጅ ምግቦች', viewMenu: 'ሜኑ' },
+      so: { dashTitle: 'Xogta Maanta', todaySales: 'Iibka & Isbeddelka', ordersCount: 'Dalabyada', topWaiter: 'Kabalyeeriga Ugu Sareeya', payMix: 'Qaybaha Lacag-bixinta', brandProfile: 'Habaynta Summadda', quickActions: 'Hawlaha Degdegga', addDish: 'Ku Dar Cunto', qrMenu: 'QR Liiska', inviteStaff: 'Koodhka', topDishes: 'Cuntooyinka Ugu Iibka Badan', viewMenu: 'Liiska' }
+    };
+    let idx = 0;
+    document.getElementById('lang-cycle').addEventListener('click', () => {
+      idx = (idx + 1) % langs.length;
+      const l = langs[idx];
+      document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr';
+      document.getElementById('lang-label').textContent = labels[l];
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        if (copy[l][el.dataset.i18n]) el.textContent = copy[l][el.dataset.i18n];
+      });
+    });
+
+    renderSalesChart();
+  </script>
+
+
+</body></html>
